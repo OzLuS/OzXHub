@@ -1,0 +1,1247 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local OzXHub = Instance.new("ScreenGui")
+local MainFrame = Instance.new("Frame")
+local UICorner = Instance.new("UICorner")
+local BottomBar = Instance.new("Frame")
+local Bottom = Instance.new("Frame")
+local UICorner_2 = Instance.new("UICorner")
+local StatusUndetectedVersion100BizzareLineage = Instance.new("TextLabel")
+local UICorner_3 = Instance.new("UICorner")
+local SideBar = Instance.new("Frame")
+local Buttons = Instance.new("Frame")
+local Settings = Instance.new("TextButton")
+local UICorner_4 = Instance.new("UICorner")
+local Vector = Instance.new("ImageLabel")
+local Main = Instance.new("TextButton")
+local UICorner_5 = Instance.new("UICorner")
+local Vector_2 = Instance.new("ImageLabel")
+local Auto = Instance.new("TextButton")
+local UICorner_6 = Instance.new("UICorner")
+local Vector_3 = Instance.new("ImageLabel")
+local item = Instance.new("TextButton")
+local UICorner_7 = Instance.new("UICorner")
+local Vector_4 = Instance.new("ImageLabel")
+local Store = Instance.new("TextButton")
+local UICorner_8 = Instance.new("UICorner")
+local Vector_5 = Instance.new("ImageLabel")
+local Misc = Instance.new("TextButton")
+local UICorner_9 = Instance.new("UICorner")
+local Vector_6 = Instance.new("ImageLabel")
+local Raids = Instance.new("TextButton")
+local UICorner_10 = Instance.new("UICorner")
+local battle1 = Instance.new("ImageLabel")
+local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+local AutoFarm = Instance.new("TextLabel")
+local Item = Instance.new("TextLabel")
+local Main_2 = Instance.new("TextLabel")
+local Misc_2 = Instance.new("TextLabel")
+local Raids_2 = Instance.new("TextLabel")
+local Settings_2 = Instance.new("TextLabel")
+local Store_2 = Instance.new("TextLabel")
+local TopBar = Instance.new("Frame")
+local Top = Instance.new("Frame")
+local Minimize = Instance.new("ImageButton")
+local Close = Instance.new("ImageButton")
+local Alt = Instance.new("ImageButton")
+local UICorner_11 = Instance.new("UICorner")
+local OzX = Instance.new("TextLabel")
+local BizzareLineage = Instance.new("TextLabel")
+local SelectedTab = Instance.new("Frame")
+local UICorner_12 = Instance.new("UICorner")
+local Settings_3 = Instance.new("ScrollingFrame")
+local TextLabel = Instance.new("TextLabel")
+local UICorner_13 = Instance.new("UICorner")
+local Auto_2 = Instance.new("ScrollingFrame")
+local TextLabel_2 = Instance.new("TextLabel")
+local UICorner_14 = Instance.new("UICorner")
+local item_2 = Instance.new("ScrollingFrame")
+local TextLabel_3 = Instance.new("TextLabel")
+local UICorner_15 = Instance.new("UICorner")
+local Store_3 = Instance.new("ScrollingFrame")
+local TextLabel_4 = Instance.new("TextLabel")
+local UICorner_16 = Instance.new("UICorner")
+local Misc_3 = Instance.new("ScrollingFrame")
+local TextLabel_5 = Instance.new("TextLabel")
+local UICorner_17 = Instance.new("UICorner")
+local WalkSpeedInput = Instance.new("TextBox")
+local UICorner_18 = Instance.new("UICorner")
+local WalkSpeedButton = Instance.new("TextButton")
+local UICorner_19 = Instance.new("UICorner")
+local JumpHeightInput = Instance.new("TextBox")
+local UICorner_20 = Instance.new("UICorner")
+local JumpPowerButton = Instance.new("TextButton")
+local UICorner_21 = Instance.new("UICorner")
+local Raids_3 = Instance.new("ScrollingFrame")
+local TextLabel_6 = Instance.new("TextLabel")
+local UICorner_22 = Instance.new("UICorner")
+local Main_3 = Instance.new("ScrollingFrame")
+local MainPage = Instance.new("Frame")
+local DiscordMenu = Instance.new("Frame")
+local UICorner_23 = Instance.new("UICorner")
+local discord = Instance.new("ImageLabel")
+local UIAspectRatioConstraint_2 = Instance.new("UIAspectRatioConstraint")
+local CopyDiscordLink = Instance.new("TextLabel")
+local PingMenu = Instance.new("Frame")
+local UICorner_24 = Instance.new("UICorner")
+local wifi = Instance.new("ImageLabel")
+local UIAspectRatioConstraint_3 = Instance.new("UIAspectRatioConstraint")
+local Pingcounter = Instance.new("TextLabel")
+local Ping = Instance.new("TextLabel")
+local UserMenu = Instance.new("Frame")
+local UICorner_25 = Instance.new("UICorner")
+local user = Instance.new("ImageLabel")
+local UIAspectRatioConstraint_4 = Instance.new("UIAspectRatioConstraint")
+local UICorner_26 = Instance.new("UICorner")
+local displayusername = Instance.new("TextLabel")
+local User = Instance.new("TextLabel")
+local FpsView = Instance.new("Frame")
+local UICorner_27 = Instance.new("UICorner")
+local Fps = Instance.new("ImageLabel")
+local UIAspectRatioConstraint_5 = Instance.new("UIAspectRatioConstraint")
+local Fpscounter = Instance.new("TextLabel")
+local Fps_2 = Instance.new("TextLabel")
+local UIListLayout = Instance.new("UIListLayout")
+local UIGradient = Instance.new("UIGradient")
+
+--Properties:
+
+OzXHub.Name = "OzXHub"
+OzXHub.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+OzXHub.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+MainFrame.Name = "MainFrame"
+MainFrame.Parent = OzXHub
+MainFrame.Active = true
+MainFrame.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+MainFrame.BorderSizePixel = 0
+MainFrame.ClipsDescendants = true
+MainFrame.Position = UDim2.new(0, 423, 0, 217)
+MainFrame.Size = UDim2.new(0, 721, 0, 374)
+MainFrame.ZIndex = -1
+
+UICorner.CornerRadius = UDim.new(0, 3)
+UICorner.Parent = MainFrame
+
+BottomBar.Name = "BottomBar"
+BottomBar.Parent = MainFrame
+BottomBar.Active = true
+BottomBar.BackgroundTransparency = 1.000
+BottomBar.BorderSizePixel = 0
+BottomBar.Position = UDim2.new(0, 1, 0, 360)
+BottomBar.Size = UDim2.new(0, 720, 0, 14)
+BottomBar.ZIndex = 3
+
+Bottom.Name = "Bottom"
+Bottom.Parent = BottomBar
+Bottom.Active = true
+Bottom.BackgroundColor3 = Color3.fromRGB(22, 22, 22)
+Bottom.BorderSizePixel = 0
+Bottom.Size = UDim2.new(0, 720, 0, 14)
+Bottom.ZIndex = 2
+
+UICorner_2.CornerRadius = UDim.new(0, 3)
+UICorner_2.Parent = Bottom
+
+StatusUndetectedVersion100BizzareLineage.Name = "Status: Undetected | Version: 1.0.0 | Bizzare Lineage"
+StatusUndetectedVersion100BizzareLineage.Parent = Bottom
+StatusUndetectedVersion100BizzareLineage.Active = true
+StatusUndetectedVersion100BizzareLineage.BackgroundTransparency = 1.000
+StatusUndetectedVersion100BizzareLineage.BorderSizePixel = 0
+StatusUndetectedVersion100BizzareLineage.Position = UDim2.new(0, 5, 0, 3)
+StatusUndetectedVersion100BizzareLineage.Size = UDim2.new(0, 218, 0, 11)
+StatusUndetectedVersion100BizzareLineage.Font = Enum.Font.Unknown
+StatusUndetectedVersion100BizzareLineage.Text = "Status: Undetected | Version: 1.0.0 | Bizzare Lineage"
+StatusUndetectedVersion100BizzareLineage.TextColor3 = Color3.fromRGB(175, 0, 250)
+StatusUndetectedVersion100BizzareLineage.TextSize = 9.000
+StatusUndetectedVersion100BizzareLineage.TextWrapped = true
+StatusUndetectedVersion100BizzareLineage.TextXAlignment = Enum.TextXAlignment.Left
+StatusUndetectedVersion100BizzareLineage.TextYAlignment = Enum.TextYAlignment.Top
+
+UICorner_3.CornerRadius = UDim.new(0, 3)
+UICorner_3.Parent = BottomBar
+
+SideBar.Name = "SideBar"
+SideBar.Parent = MainFrame
+SideBar.Active = true
+SideBar.BackgroundTransparency = 1.000
+SideBar.BorderSizePixel = 0
+SideBar.Position = UDim2.new(0, 0, 0, 26)
+SideBar.Size = UDim2.new(0, 168, 0, 334)
+SideBar.ZIndex = 2
+
+Buttons.Name = "Buttons"
+Buttons.Parent = SideBar
+Buttons.Active = true
+Buttons.BackgroundColor3 = Color3.fromRGB(13, 13, 13)
+Buttons.BorderSizePixel = 0
+Buttons.Size = UDim2.new(0, 168, 0, 334)
+
+Settings.Name = "Settings"
+Settings.Parent = Buttons
+Settings.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Settings.BackgroundTransparency = 0.100
+Settings.BorderSizePixel = 0
+Settings.Position = UDim2.new(0, 5, 0, 234)
+Settings.Selectable = false
+Settings.Size = UDim2.new(0, 158, 0, 28)
+Settings.ZIndex = 0
+Settings.Text = ""
+Settings.TextTransparency = 1.000
+
+UICorner_4.CornerRadius = UDim.new(0, 3)
+UICorner_4.Parent = Settings
+
+Vector.Name = "Vector"
+Vector.Parent = Settings
+Vector.Active = true
+Vector.BackgroundTransparency = 1.000
+Vector.BorderSizePixel = 0
+Vector.Position = UDim2.new(0, 7, 0, 6)
+Vector.Size = UDim2.new(0, 14, 0, 15)
+Vector.Image = "rbxassetid://96075371884265"
+Vector.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Main.Name = "Main"
+Main.Parent = Buttons
+Main.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Main.BackgroundTransparency = 0.100
+Main.BorderSizePixel = 0
+Main.Position = UDim2.new(0.0297619049, 0, 0.032934133, 0)
+Main.Selectable = false
+Main.Size = UDim2.new(0, 158, 0, 28)
+Main.ZIndex = 0
+Main.Text = ""
+Main.TextTransparency = 1.000
+
+UICorner_5.CornerRadius = UDim.new(0, 3)
+UICorner_5.Parent = Main
+
+Vector_2.Name = "Vector"
+Vector_2.Parent = Main
+Vector_2.Active = true
+Vector_2.BackgroundTransparency = 1.000
+Vector_2.BorderSizePixel = 0
+Vector_2.Position = UDim2.new(0, 7, 0, 7)
+Vector_2.Size = UDim2.new(0, 15, 0, 14)
+Vector_2.Image = "rbxassetid://97755808753989"
+Vector_2.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Auto.Name = "Auto"
+Auto.Parent = Buttons
+Auto.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Auto.BackgroundTransparency = 0.100
+Auto.BorderSizePixel = 0
+Auto.Position = UDim2.new(0, 5, 0, 48)
+Auto.Selectable = false
+Auto.Size = UDim2.new(0, 158, 0, 28)
+Auto.ZIndex = 0
+Auto.Text = ""
+Auto.TextTransparency = 1.000
+
+UICorner_6.CornerRadius = UDim.new(0, 3)
+UICorner_6.Parent = Auto
+
+Vector_3.Name = "Vector"
+Vector_3.Parent = Auto
+Vector_3.Active = true
+Vector_3.BackgroundTransparency = 1.000
+Vector_3.BorderSizePixel = 0
+Vector_3.Position = UDim2.new(0, 7, 0, 10)
+Vector_3.Size = UDim2.new(0, 15, 0, 11)
+Vector_3.Image = "rbxassetid://93310323562376"
+Vector_3.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+item.Name = "item"
+item.Parent = Buttons
+item.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+item.BackgroundTransparency = 0.100
+item.BorderSizePixel = 0
+item.Position = UDim2.new(0, 5, 0, 85)
+item.Selectable = false
+item.Size = UDim2.new(0, 158, 0, 28)
+item.ZIndex = 0
+item.Text = ""
+item.TextTransparency = 1.000
+
+UICorner_7.CornerRadius = UDim.new(0, 3)
+UICorner_7.Parent = item
+
+Vector_4.Name = "Vector"
+Vector_4.Parent = item
+Vector_4.Active = true
+Vector_4.BackgroundTransparency = 1.000
+Vector_4.BorderSizePixel = 0
+Vector_4.Position = UDim2.new(0, 7, 0, 7)
+Vector_4.Size = UDim2.new(0, 16, 0, 18)
+Vector_4.Image = "rbxassetid://110045521223144"
+Vector_4.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Store.Name = "Store"
+Store.Parent = Buttons
+Store.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Store.BackgroundTransparency = 0.100
+Store.BorderSizePixel = 0
+Store.Position = UDim2.new(0, 5, 0, 122)
+Store.Selectable = false
+Store.Size = UDim2.new(0, 158, 0, 28)
+Store.ZIndex = 0
+Store.Text = ""
+Store.TextTransparency = 1.000
+
+UICorner_8.CornerRadius = UDim.new(0, 3)
+UICorner_8.Parent = Store
+
+Vector_5.Name = "Vector"
+Vector_5.Parent = Store
+Vector_5.Active = true
+Vector_5.BackgroundTransparency = 1.000
+Vector_5.BorderSizePixel = 0
+Vector_5.Position = UDim2.new(0, 7, 0, 7)
+Vector_5.Size = UDim2.new(0, 15, 0, 15)
+Vector_5.Image = "rbxassetid://118239318077767"
+Vector_5.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Misc.Name = "Misc"
+Misc.Parent = Buttons
+Misc.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Misc.BackgroundTransparency = 0.100
+Misc.BorderSizePixel = 0
+Misc.Position = UDim2.new(0, 5, 0, 160)
+Misc.Selectable = false
+Misc.Size = UDim2.new(0, 158, 0, 28)
+Misc.ZIndex = 0
+Misc.Text = ""
+Misc.TextTransparency = 1.000
+
+UICorner_9.CornerRadius = UDim.new(0, 3)
+UICorner_9.Parent = Misc
+
+Vector_6.Name = "Vector"
+Vector_6.Parent = Misc
+Vector_6.Active = true
+Vector_6.BackgroundTransparency = 1.000
+Vector_6.BorderSizePixel = 0
+Vector_6.Position = UDim2.new(0, 7, 0, 6)
+Vector_6.Size = UDim2.new(0, 15, 0, 15)
+Vector_6.Image = "rbxassetid://117055479134183"
+Vector_6.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Raids.Name = "Raids"
+Raids.Parent = Buttons
+Raids.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
+Raids.BackgroundTransparency = 0.100
+Raids.BorderSizePixel = 0
+Raids.Position = UDim2.new(0, 5, 0, 197)
+Raids.Selectable = false
+Raids.Size = UDim2.new(0, 158, 0, 28)
+Raids.ZIndex = 0
+Raids.Text = ""
+Raids.TextTransparency = 1.000
+
+UICorner_10.CornerRadius = UDim.new(0, 3)
+UICorner_10.Parent = Raids
+
+battle1.Name = "battle 1"
+battle1.Parent = Raids
+battle1.Active = true
+battle1.BackgroundTransparency = 1.000
+battle1.BorderSizePixel = 0
+battle1.Position = UDim2.new(0, 7, 0, 6)
+battle1.Size = UDim2.new(0, 15, 0, 15)
+battle1.Image = "rbxassetid://121435322655340"
+battle1.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+UIAspectRatioConstraint.Parent = battle1
+UIAspectRatioConstraint.DominantAxis = Enum.DominantAxis.Height
+
+AutoFarm.Name = "Auto Farm"
+AutoFarm.Parent = Buttons
+AutoFarm.Active = true
+AutoFarm.BackgroundTransparency = 1.000
+AutoFarm.BorderSizePixel = 0
+AutoFarm.Position = UDim2.new(0, 36, 0, 54)
+AutoFarm.Size = UDim2.new(0, 80, 0, 20)
+AutoFarm.Font = Enum.Font.Roboto
+AutoFarm.Text = "Auto Farm"
+AutoFarm.TextColor3 = Color3.fromRGB(255, 255, 255)
+AutoFarm.TextSize = 17.000
+AutoFarm.TextWrapped = true
+AutoFarm.TextXAlignment = Enum.TextXAlignment.Left
+AutoFarm.TextYAlignment = Enum.TextYAlignment.Top
+
+Item.Name = "Item"
+Item.Parent = Buttons
+Item.Active = true
+Item.BackgroundTransparency = 1.000
+Item.BorderSizePixel = 0
+Item.Position = UDim2.new(0, 36, 0, 90)
+Item.Size = UDim2.new(0, 35, 0, 20)
+Item.Font = Enum.Font.Roboto
+Item.Text = "Item"
+Item.TextColor3 = Color3.fromRGB(255, 255, 255)
+Item.TextSize = 17.000
+Item.TextWrapped = true
+Item.TextXAlignment = Enum.TextXAlignment.Left
+Item.TextYAlignment = Enum.TextYAlignment.Top
+
+Main_2.Name = "Main"
+Main_2.Parent = Buttons
+Main_2.Active = true
+Main_2.BackgroundTransparency = 1.000
+Main_2.BorderSizePixel = 0
+Main_2.Position = UDim2.new(0, 36, 0, 16)
+Main_2.Size = UDim2.new(0, 38, 0, 20)
+Main_2.Font = Enum.Font.Roboto
+Main_2.Text = "Main"
+Main_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Main_2.TextSize = 17.000
+Main_2.TextWrapped = true
+Main_2.TextXAlignment = Enum.TextXAlignment.Left
+Main_2.TextYAlignment = Enum.TextYAlignment.Top
+
+Misc_2.Name = "Misc"
+Misc_2.Parent = Buttons
+Misc_2.Active = true
+Misc_2.BackgroundTransparency = 1.000
+Misc_2.BorderSizePixel = 0
+Misc_2.Position = UDim2.new(0, 36, 0, 164)
+Misc_2.Size = UDim2.new(0, 37, 0, 20)
+Misc_2.Font = Enum.Font.Roboto
+Misc_2.Text = "Misc"
+Misc_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Misc_2.TextSize = 17.000
+Misc_2.TextWrapped = true
+Misc_2.TextXAlignment = Enum.TextXAlignment.Left
+Misc_2.TextYAlignment = Enum.TextYAlignment.Top
+
+Raids_2.Name = "Raids"
+Raids_2.Parent = Buttons
+Raids_2.Active = true
+Raids_2.BackgroundTransparency = 1.000
+Raids_2.BorderSizePixel = 0
+Raids_2.Position = UDim2.new(0, 36, 0, 201)
+Raids_2.Size = UDim2.new(0, 43, 0, 20)
+Raids_2.Font = Enum.Font.Roboto
+Raids_2.Text = "Raids"
+Raids_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Raids_2.TextSize = 17.000
+Raids_2.TextWrapped = true
+Raids_2.TextXAlignment = Enum.TextXAlignment.Left
+Raids_2.TextYAlignment = Enum.TextYAlignment.Top
+
+Settings_2.Name = "Settings"
+Settings_2.Parent = Buttons
+Settings_2.Active = true
+Settings_2.BackgroundTransparency = 1.000
+Settings_2.BorderSizePixel = 0
+Settings_2.Position = UDim2.new(0, 36, 0, 238)
+Settings_2.Size = UDim2.new(0, 64, 0, 20)
+Settings_2.Font = Enum.Font.Roboto
+Settings_2.Text = "Settings"
+Settings_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Settings_2.TextSize = 17.000
+Settings_2.TextWrapped = true
+Settings_2.TextXAlignment = Enum.TextXAlignment.Left
+Settings_2.TextYAlignment = Enum.TextYAlignment.Top
+
+Store_2.Name = "Store"
+Store_2.Parent = Buttons
+Store_2.Active = true
+Store_2.BackgroundTransparency = 1.000
+Store_2.BorderSizePixel = 0
+Store_2.Position = UDim2.new(0, 36, 0, 127)
+Store_2.Size = UDim2.new(0, 41, 0, 20)
+Store_2.Font = Enum.Font.Roboto
+Store_2.Text = "Store"
+Store_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Store_2.TextSize = 17.000
+Store_2.TextWrapped = true
+Store_2.TextXAlignment = Enum.TextXAlignment.Left
+Store_2.TextYAlignment = Enum.TextYAlignment.Top
+
+TopBar.Name = "TopBar"
+TopBar.Parent = MainFrame
+TopBar.Active = true
+TopBar.BackgroundTransparency = 1.000
+TopBar.BorderSizePixel = 0
+TopBar.Size = UDim2.new(0, 721, 0, 26)
+TopBar.ZIndex = 3
+
+Top.Name = "Top"
+Top.Parent = TopBar
+Top.Active = true
+Top.BackgroundColor3 = Color3.fromRGB(22, 22, 22)
+Top.BorderSizePixel = 0
+Top.Size = UDim2.new(0, 721, 0, 26)
+
+Minimize.Name = "Minimize"
+Minimize.Parent = Top
+Minimize.BackgroundTransparency = 1.000
+Minimize.BorderSizePixel = 0
+Minimize.Position = UDim2.new(0, 647, 0, 6)
+Minimize.Selectable = false
+Minimize.Size = UDim2.new(0, 14, 0, 14)
+Minimize.Image = "rbxassetid://75850973505277"
+Minimize.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Close.Name = "Close"
+Close.Parent = Top
+Close.BackgroundTransparency = 1.000
+Close.BorderSizePixel = 0
+Close.Position = UDim2.new(0, 696, 0, 6)
+Close.Selectable = false
+Close.Size = UDim2.new(0, 15, 0, 15)
+Close.Image = "rbxassetid://117001425597246"
+Close.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+Alt.Name = "Alt"
+Alt.Parent = Top
+Alt.BackgroundTransparency = 1.000
+Alt.BorderSizePixel = 0
+Alt.Position = UDim2.new(0, 671, 0, 6)
+Alt.Selectable = false
+Alt.Size = UDim2.new(0, 15, 0, 15)
+Alt.Image = "rbxassetid://79603869821556"
+Alt.ImageColor3 = Color3.fromRGB(137, 7, 250)
+
+UICorner_11.CornerRadius = UDim.new(0, 3)
+UICorner_11.Parent = Top
+
+OzX.Name = "OzX |"
+OzX.Parent = TopBar
+OzX.Active = true
+OzX.BackgroundTransparency = 1.000
+OzX.BorderSizePixel = 0
+OzX.Position = UDim2.new(0, 6, 0, 3)
+OzX.Size = UDim2.new(0, 40, 0, 20)
+OzX.Font = Enum.Font.Unknown
+OzX.Text = "OzX |"
+OzX.TextColor3 = Color3.fromRGB(255, 255, 255)
+OzX.TextSize = 17.000
+OzX.TextWrapped = true
+OzX.TextXAlignment = Enum.TextXAlignment.Left
+OzX.TextYAlignment = Enum.TextYAlignment.Top
+
+BizzareLineage.Name = "Bizzare Lineage"
+BizzareLineage.Parent = TopBar
+BizzareLineage.Active = true
+BizzareLineage.BackgroundTransparency = 1.000
+BizzareLineage.BorderSizePixel = 0
+BizzareLineage.Position = UDim2.new(0, 46, 0, 3)
+BizzareLineage.Size = UDim2.new(0, 111, 0, 20)
+BizzareLineage.Font = Enum.Font.Unknown
+BizzareLineage.Text = "Bizzare Lineage"
+BizzareLineage.TextColor3 = Color3.fromRGB(175, 0, 250)
+BizzareLineage.TextSize = 17.000
+BizzareLineage.TextWrapped = true
+BizzareLineage.TextXAlignment = Enum.TextXAlignment.Left
+BizzareLineage.TextYAlignment = Enum.TextYAlignment.Top
+
+SelectedTab.Name = "SelectedTab"
+SelectedTab.Parent = MainFrame
+SelectedTab.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+SelectedTab.BorderColor3 = Color3.fromRGB(0, 0, 0)
+SelectedTab.BorderSizePixel = 0
+SelectedTab.Position = UDim2.new(0.233009711, 0, 0.0695187151, 0)
+SelectedTab.Size = UDim2.new(0, 553, 0, 334)
+SelectedTab.ZIndex = 0
+
+UICorner_12.CornerRadius = UDim.new(0, 3)
+UICorner_12.Parent = SelectedTab
+
+Settings_3.Name = "Settings"
+Settings_3.Parent = SelectedTab
+Settings_3.Active = true
+Settings_3.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+Settings_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Settings_3.BorderSizePixel = 0
+Settings_3.Position = UDim2.new(1, 0, -0.00233760988, 0)
+Settings_3.Size = UDim2.new(0, -553, 0, 334)
+Settings_3.Visible = false
+Settings_3.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+TextLabel.Parent = Settings_3
+TextLabel.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.ClipsDescendants = true
+TextLabel.Position = UDim2.new(0, -122, 0, 13)
+TextLabel.Size = UDim2.new(0, -290, 0, 25)
+TextLabel.Font = Enum.Font.Unknown
+TextLabel.Text = "Settings"
+TextLabel.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+UICorner_13.CornerRadius = UDim.new(0, 32)
+UICorner_13.Parent = TextLabel
+
+Auto_2.Name = "Auto"
+Auto_2.Parent = SelectedTab
+Auto_2.Active = true
+Auto_2.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+Auto_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Auto_2.BorderSizePixel = 0
+Auto_2.Position = UDim2.new(1, 0, -0.00233760988, 0)
+Auto_2.Size = UDim2.new(0, -553, 0, 334)
+Auto_2.Visible = false
+Auto_2.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+TextLabel_2.Parent = Auto_2
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.ClipsDescendants = true
+TextLabel_2.Position = UDim2.new(0, -122, 0, 13)
+TextLabel_2.Size = UDim2.new(0, -290, 0, 25)
+TextLabel_2.Font = Enum.Font.Unknown
+TextLabel_2.Text = "Auto Farm"
+TextLabel_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.TextScaled = true
+TextLabel_2.TextSize = 14.000
+TextLabel_2.TextWrapped = true
+
+UICorner_14.CornerRadius = UDim.new(0, 32)
+UICorner_14.Parent = TextLabel_2
+
+item_2.Name = "item"
+item_2.Parent = SelectedTab
+item_2.Active = true
+item_2.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+item_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+item_2.BorderSizePixel = 0
+item_2.Position = UDim2.new(1, 0, -0.00233760988, 0)
+item_2.Size = UDim2.new(0, -553, 0, 334)
+item_2.Visible = false
+item_2.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+TextLabel_3.Parent = item_2
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.ClipsDescendants = true
+TextLabel_3.Position = UDim2.new(0, -122, 0, 13)
+TextLabel_3.Size = UDim2.new(0, -290, 0, 25)
+TextLabel_3.Font = Enum.Font.Unknown
+TextLabel_3.Text = "Item"
+TextLabel_3.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.TextScaled = true
+TextLabel_3.TextSize = 14.000
+TextLabel_3.TextWrapped = true
+
+UICorner_15.CornerRadius = UDim.new(0, 32)
+UICorner_15.Parent = TextLabel_3
+
+Store_3.Name = "Store"
+Store_3.Parent = SelectedTab
+Store_3.Active = true
+Store_3.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+Store_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Store_3.BorderSizePixel = 0
+Store_3.Position = UDim2.new(1, 0, -0.00233760988, 0)
+Store_3.Size = UDim2.new(0, -553, 0, 334)
+Store_3.Visible = false
+Store_3.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+TextLabel_4.Parent = Store_3
+TextLabel_4.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextLabel_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_4.BorderSizePixel = 0
+TextLabel_4.ClipsDescendants = true
+TextLabel_4.Position = UDim2.new(0, -122, 0, 13)
+TextLabel_4.Size = UDim2.new(0, -290, 0, 25)
+TextLabel_4.Font = Enum.Font.Unknown
+TextLabel_4.Text = "Store"
+TextLabel_4.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_4.TextScaled = true
+TextLabel_4.TextSize = 14.000
+TextLabel_4.TextWrapped = true
+
+UICorner_16.CornerRadius = UDim.new(0, 32)
+UICorner_16.Parent = TextLabel_4
+
+Misc_3.Name = "Misc"
+Misc_3.Parent = SelectedTab
+Misc_3.Active = true
+Misc_3.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+Misc_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Misc_3.BorderSizePixel = 0
+Misc_3.Position = UDim2.new(1, 0, -0.00233760988, 0)
+Misc_3.Size = UDim2.new(0, -553, 0, 334)
+Misc_3.Visible = false
+Misc_3.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+TextLabel_5.Parent = Misc_3
+TextLabel_5.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextLabel_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_5.BorderSizePixel = 0
+TextLabel_5.ClipsDescendants = true
+TextLabel_5.Position = UDim2.new(0, -122, 0, 13)
+TextLabel_5.Size = UDim2.new(0, -290, 0, 25)
+TextLabel_5.Font = Enum.Font.Unknown
+TextLabel_5.Text = "Misc"
+TextLabel_5.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_5.TextScaled = true
+TextLabel_5.TextSize = 14.000
+TextLabel_5.TextWrapped = true
+
+UICorner_17.CornerRadius = UDim.new(0, 32)
+UICorner_17.Parent = TextLabel_5
+
+WalkSpeedInput.Name = "WalkSpeedInput"
+WalkSpeedInput.Parent = Misc_3
+WalkSpeedInput.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+WalkSpeedInput.BorderColor3 = Color3.fromRGB(0, 0, 0)
+WalkSpeedInput.BorderSizePixel = 0
+WalkSpeedInput.Position = UDim2.new(0, -525, 0, 47)
+WalkSpeedInput.Size = UDim2.new(0, 91, 0, 22)
+WalkSpeedInput.Font = Enum.Font.Unknown
+WalkSpeedInput.Text = ""
+WalkSpeedInput.TextColor3 = Color3.fromRGB(255, 255, 255)
+WalkSpeedInput.TextScaled = true
+WalkSpeedInput.TextSize = 14.000
+WalkSpeedInput.TextWrapped = true
+
+UICorner_18.CornerRadius = UDim.new(0, 3)
+UICorner_18.Parent = WalkSpeedInput
+
+WalkSpeedButton.Name = "WalkSpeedButton"
+WalkSpeedButton.Parent = Misc_3
+WalkSpeedButton.Active = false
+WalkSpeedButton.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+WalkSpeedButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+WalkSpeedButton.BorderSizePixel = 0
+WalkSpeedButton.Position = UDim2.new(0, -412, 0, 47)
+WalkSpeedButton.Selectable = false
+WalkSpeedButton.Size = UDim2.new(0, 107, 0, 22)
+WalkSpeedButton.Font = Enum.Font.Unknown
+WalkSpeedButton.Text = "Change WalkSpeed"
+WalkSpeedButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+WalkSpeedButton.TextScaled = true
+WalkSpeedButton.TextSize = 14.000
+WalkSpeedButton.TextWrapped = true
+
+UICorner_19.CornerRadius = UDim.new(0, 3)
+UICorner_19.Parent = WalkSpeedButton
+
+JumpHeightInput.Name = "JumpHeightInput"
+JumpHeightInput.Parent = Misc_3
+JumpHeightInput.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+JumpHeightInput.BorderColor3 = Color3.fromRGB(0, 0, 0)
+JumpHeightInput.BorderSizePixel = 0
+JumpHeightInput.Position = UDim2.new(0, -525, 0, 85)
+JumpHeightInput.Size = UDim2.new(0, 91, 0, 22)
+JumpHeightInput.Font = Enum.Font.Unknown
+JumpHeightInput.Text = ""
+JumpHeightInput.TextColor3 = Color3.fromRGB(255, 255, 255)
+JumpHeightInput.TextScaled = true
+JumpHeightInput.TextSize = 14.000
+JumpHeightInput.TextWrapped = true
+
+UICorner_20.CornerRadius = UDim.new(0, 3)
+UICorner_20.Parent = JumpHeightInput
+
+JumpPowerButton.Name = "JumpPowerButton"
+JumpPowerButton.Parent = Misc_3
+JumpPowerButton.Active = false
+JumpPowerButton.BackgroundColor3 = Color3.fromRGB(12, 12, 12)
+JumpPowerButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+JumpPowerButton.BorderSizePixel = 0
+JumpPowerButton.Position = UDim2.new(0, -412, 0, 85)
+JumpPowerButton.Selectable = false
+JumpPowerButton.Size = UDim2.new(0, 107, 0, 22)
+JumpPowerButton.Font = Enum.Font.Unknown
+JumpPowerButton.Text = "Change JumpPower"
+JumpPowerButton.TextColor3 = Color3.fromRGB(255, 255, 255)
+JumpPowerButton.TextScaled = true
+JumpPowerButton.TextSize = 14.000
+JumpPowerButton.TextWrapped = true
+
+UICorner_21.CornerRadius = UDim.new(0, 3)
+UICorner_21.Parent = JumpPowerButton
+
+Raids_3.Name = "Raids"
+Raids_3.Parent = SelectedTab
+Raids_3.Active = true
+Raids_3.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+Raids_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Raids_3.BorderSizePixel = 0
+Raids_3.Position = UDim2.new(1, 0, -0.00233760988, 0)
+Raids_3.Size = UDim2.new(0, -553, 0, 334)
+Raids_3.Visible = false
+Raids_3.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+TextLabel_6.Parent = Raids_3
+TextLabel_6.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+TextLabel_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_6.BorderSizePixel = 0
+TextLabel_6.ClipsDescendants = true
+TextLabel_6.Position = UDim2.new(0, -122, 0, 13)
+TextLabel_6.Size = UDim2.new(0, -290, 0, 25)
+TextLabel_6.Font = Enum.Font.Unknown
+TextLabel_6.Text = "Raids"
+TextLabel_6.TextColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_6.TextScaled = true
+TextLabel_6.TextSize = 14.000
+TextLabel_6.TextWrapped = true
+
+UICorner_22.CornerRadius = UDim.new(0, 32)
+UICorner_22.Parent = TextLabel_6
+
+Main_3.Name = "Main"
+Main_3.Parent = SelectedTab
+Main_3.Active = true
+Main_3.BackgroundColor3 = Color3.fromRGB(17, 17, 17)
+Main_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Main_3.BorderSizePixel = 0
+Main_3.Position = UDim2.new(1, 0, -0.00233760988, 0)
+Main_3.Size = UDim2.new(0, -553, 0, 334)
+Main_3.CanvasSize = UDim2.new(0, 0, 3, 0)
+
+MainPage.Name = "MainPage"
+MainPage.Parent = Main_3
+MainPage.Active = true
+MainPage.BackgroundTransparency = 1.000
+MainPage.BorderSizePixel = 0
+MainPage.Position = UDim2.new(0, -539, 0, 11)
+MainPage.Size = UDim2.new(0, 685, 0, 231)
+
+DiscordMenu.Name = "DiscordMenu"
+DiscordMenu.Parent = MainPage
+DiscordMenu.Active = true
+DiscordMenu.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+DiscordMenu.BorderSizePixel = 0
+DiscordMenu.Position = UDim2.new(0, 0, 0, 103)
+DiscordMenu.Size = UDim2.new(0, 525, 0, 25)
+
+UICorner_23.CornerRadius = UDim.new(0, 3)
+UICorner_23.Parent = DiscordMenu
+
+discord.Name = "discord"
+discord.Parent = DiscordMenu
+discord.Active = true
+discord.BackgroundTransparency = 1.000
+discord.BorderSizePixel = 0
+discord.Position = UDim2.new(0, 7, 0, 3)
+discord.Size = UDim2.new(0, 19, 0, 19)
+discord.Image = "rbxassetid://101260680972096"
+discord.ImageColor3 = Color3.fromRGB(88, 46, 255)
+
+UIAspectRatioConstraint_2.Parent = discord
+UIAspectRatioConstraint_2.DominantAxis = Enum.DominantAxis.Height
+
+CopyDiscordLink.Name = "Copy Discord Link"
+CopyDiscordLink.Parent = DiscordMenu
+CopyDiscordLink.Active = true
+CopyDiscordLink.BackgroundTransparency = 1.000
+CopyDiscordLink.BorderSizePixel = 0
+CopyDiscordLink.Position = UDim2.new(0, 31, 0, 2)
+CopyDiscordLink.Size = UDim2.new(0, 136, 0, 20)
+CopyDiscordLink.Font = Enum.Font.Roboto
+CopyDiscordLink.Text = "Copy Discord Link"
+CopyDiscordLink.TextColor3 = Color3.fromRGB(255, 255, 255)
+CopyDiscordLink.TextSize = 17.000
+CopyDiscordLink.TextWrapped = true
+CopyDiscordLink.TextXAlignment = Enum.TextXAlignment.Left
+CopyDiscordLink.TextYAlignment = Enum.TextYAlignment.Top
+
+PingMenu.Name = "PingMenu"
+PingMenu.Parent = MainPage
+PingMenu.Active = true
+PingMenu.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+PingMenu.BorderSizePixel = 0
+PingMenu.Size = UDim2.new(0, 525, 0, 25)
+
+UICorner_24.CornerRadius = UDim.new(0, 3)
+UICorner_24.Parent = PingMenu
+
+wifi.Name = "wifi"
+wifi.Parent = PingMenu
+wifi.Active = true
+wifi.BackgroundTransparency = 1.000
+wifi.BorderSizePixel = 0
+wifi.Position = UDim2.new(0, 7, 0, 3)
+wifi.Size = UDim2.new(0, 19, 0, 19)
+wifi.Image = "rbxassetid://108261770507791"
+wifi.ImageColor3 = Color3.fromRGB(59, 255, 37)
+
+UIAspectRatioConstraint_3.Parent = wifi
+UIAspectRatioConstraint_3.DominantAxis = Enum.DominantAxis.Height
+
+Pingcounter.Name = "Pingcounter"
+Pingcounter.Parent = PingMenu
+Pingcounter.Active = true
+Pingcounter.BackgroundTransparency = 1.000
+Pingcounter.BorderSizePixel = 0
+Pingcounter.Position = UDim2.new(0, 77, 0, 5)
+Pingcounter.Size = UDim2.new(0, 172, 0, 20)
+Pingcounter.Font = Enum.Font.Roboto
+Pingcounter.Text = "0ms"
+Pingcounter.TextColor3 = Color3.fromRGB(255, 255, 255)
+Pingcounter.TextSize = 17.000
+Pingcounter.TextWrapped = true
+Pingcounter.TextXAlignment = Enum.TextXAlignment.Left
+Pingcounter.TextYAlignment = Enum.TextYAlignment.Top
+
+Ping.Name = "Ping :"
+Ping.Parent = PingMenu
+Ping.Active = true
+Ping.BackgroundTransparency = 1.000
+Ping.BorderSizePixel = 0
+Ping.Position = UDim2.new(0, 31, 0, 3)
+Ping.Size = UDim2.new(0, 43, 0, 20)
+Ping.Font = Enum.Font.Roboto
+Ping.Text = "Ping :"
+Ping.TextColor3 = Color3.fromRGB(255, 255, 255)
+Ping.TextSize = 17.000
+Ping.TextWrapped = true
+Ping.TextXAlignment = Enum.TextXAlignment.Left
+Ping.TextYAlignment = Enum.TextYAlignment.Top
+
+UserMenu.Name = "UserMenu"
+UserMenu.Parent = MainPage
+UserMenu.Active = true
+UserMenu.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+UserMenu.BorderSizePixel = 0
+UserMenu.Position = UDim2.new(0, 0, 0, 67)
+UserMenu.Size = UDim2.new(0, 525, 0, 25)
+
+UICorner_25.CornerRadius = UDim.new(0, 3)
+UICorner_25.Parent = UserMenu
+
+user.Name = "user"
+user.Parent = UserMenu
+user.Active = true
+user.BackgroundTransparency = 1.000
+user.BorderSizePixel = 0
+user.Position = UDim2.new(0, 7, 0, 3)
+user.Size = UDim2.new(0, 19, 0, 19)
+user.Image = "rbxassetid://130160229634693"
+
+UIAspectRatioConstraint_4.Parent = user
+UIAspectRatioConstraint_4.DominantAxis = Enum.DominantAxis.Height
+
+UICorner_26.CornerRadius = UDim.new(1, 0)
+UICorner_26.Parent = user
+
+displayusername.Name = "displayusername"
+displayusername.Parent = UserMenu
+displayusername.Active = true
+displayusername.BackgroundTransparency = 1.000
+displayusername.BorderSizePixel = 0
+displayusername.Position = UDim2.new(0, 77, 0, 5)
+displayusername.Size = UDim2.new(0, 236, 0, 20)
+displayusername.Font = Enum.Font.Roboto
+displayusername.Text = "OzLuS"
+displayusername.TextColor3 = Color3.fromRGB(255, 255, 255)
+displayusername.TextSize = 17.000
+displayusername.TextWrapped = true
+displayusername.TextXAlignment = Enum.TextXAlignment.Left
+displayusername.TextYAlignment = Enum.TextYAlignment.Top
+
+User.Name = "User :"
+User.Parent = UserMenu
+User.Active = true
+User.BackgroundTransparency = 1.000
+User.BorderSizePixel = 0
+User.Position = UDim2.new(0, 31, 0, 4)
+User.Size = UDim2.new(0, 43, 0, 20)
+User.Font = Enum.Font.Roboto
+User.Text = "User :"
+User.TextColor3 = Color3.fromRGB(255, 255, 255)
+User.TextSize = 17.000
+User.TextWrapped = true
+User.TextXAlignment = Enum.TextXAlignment.Left
+User.TextYAlignment = Enum.TextYAlignment.Top
+
+FpsView.Name = "FpsView"
+FpsView.Parent = MainPage
+FpsView.Active = true
+FpsView.BackgroundColor3 = Color3.fromRGB(25, 25, 25)
+FpsView.BorderSizePixel = 0
+FpsView.Position = UDim2.new(0, 0, 0.129870132, 0)
+FpsView.Size = UDim2.new(0, 525, 0, 25)
+
+UICorner_27.CornerRadius = UDim.new(0, 3)
+UICorner_27.Parent = FpsView
+
+Fps.Name = "Fps"
+Fps.Parent = FpsView
+Fps.Active = true
+Fps.BackgroundTransparency = 1.000
+Fps.BorderSizePixel = 0
+Fps.Position = UDim2.new(0, 7, 0, 3)
+Fps.Size = UDim2.new(0, 19, 0, 19)
+Fps.Image = "rbxassetid://108261770507791"
+Fps.ImageColor3 = Color3.fromRGB(59, 255, 37)
+
+UIAspectRatioConstraint_5.Parent = Fps
+UIAspectRatioConstraint_5.DominantAxis = Enum.DominantAxis.Height
+
+Fpscounter.Name = "Fpscounter"
+Fpscounter.Parent = FpsView
+Fpscounter.Active = true
+Fpscounter.BackgroundTransparency = 1.000
+Fpscounter.BorderSizePixel = 0
+Fpscounter.Position = UDim2.new(0, 77, 0, 5)
+Fpscounter.Size = UDim2.new(0, 134, 0, 20)
+Fpscounter.Font = Enum.Font.Roboto
+Fpscounter.Text = "59"
+Fpscounter.TextColor3 = Color3.fromRGB(255, 255, 255)
+Fpscounter.TextSize = 17.000
+Fpscounter.TextWrapped = true
+Fpscounter.TextXAlignment = Enum.TextXAlignment.Left
+Fpscounter.TextYAlignment = Enum.TextYAlignment.Top
+
+Fps_2.Name = "Fps:"
+Fps_2.Parent = FpsView
+Fps_2.Active = true
+Fps_2.BackgroundTransparency = 1.000
+Fps_2.BorderSizePixel = 0
+Fps_2.Position = UDim2.new(0, 31, 0, 3)
+Fps_2.Size = UDim2.new(0, 43, 0, 20)
+Fps_2.Font = Enum.Font.Roboto
+Fps_2.Text = "Fps :"
+Fps_2.TextColor3 = Color3.fromRGB(255, 255, 255)
+Fps_2.TextSize = 17.000
+Fps_2.TextWrapped = true
+Fps_2.TextXAlignment = Enum.TextXAlignment.Left
+Fps_2.TextYAlignment = Enum.TextYAlignment.Top
+
+UIListLayout.Parent = MainPage
+UIListLayout.Padding = UDim.new(0, 9)
+
+UIGradient.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(237, 208, 255)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(241, 207, 255))}
+UIGradient.Rotation = -90
+UIGradient.Parent = Main_3
+
+-- Scripts:
+
+local function NAVCTKU_fake_script() -- MainPage.MainScript 
+	local script = Instance.new('LocalScript', MainPage)
+
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	local Stats = game:GetService("Stats")
+	
+	local player = Players.LocalPlayer
+	local mainPage = script.Parent
+	
+	-- UI
+	local fpsCounter = mainPage.FpsView.Fpscounter
+	local pingCounter = mainPage.PingMenu.Pingcounter
+	local usernameText = mainPage.UserMenu.displayusername
+	local userImage = mainPage.UserMenu.user
+	
+	-- USERNAME
+	usernameText.Text = player.Name
+	
+	-- AVATAR
+	local id = player.UserId
+	local img = Players:GetUserThumbnailAsync(id, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size420x420)
+	userImage.Image = img
+	
+	
+	-- FPS SYSTEM
+	local frames = 0
+	local last = tick()
+	
+	RunService.RenderStepped:Connect(function()
+	
+		frames += 1
+	
+		if tick() - last >= 1 then
+	
+			fpsCounter.Text = tostring(frames)
+	
+			-- FPS COLOR
+			if frames >= 120 then
+				fpsCounter.TextColor3 = Color3.fromRGB(0,255,0)
+			elseif frames >= 60 then
+				fpsCounter.TextColor3 = Color3.fromRGB(255,200,0)
+			else
+				fpsCounter.TextColor3 = Color3.fromRGB(255,0,0)
+			end
+	
+			frames = 0
+			last = tick()
+		end
+	
+	end)
+	
+	
+	-- PING SYSTEM (DAHA STABLE)
+	task.spawn(function()
+	
+		while true do
+	
+			local ping = math.floor(Stats.Network.ServerStatsItem["Data Ping"]:GetValue())
+	
+			pingCounter.Text = ping.." ms"
+	
+			-- PING COLOR
+			if ping <= 50 then
+				pingCounter.TextColor3 = Color3.fromRGB(0,255,0)
+			elseif ping <= 100 then
+				pingCounter.TextColor3 = Color3.fromRGB(255,200,0)
+			else
+				pingCounter.TextColor3 = Color3.fromRGB(255,0,0)
+			end
+	
+			task.wait(1)
+	
+		end
+	
+	end)
+end
+coroutine.wrap(NAVCTKU_fake_script)()
+local function ZFBGWRI_fake_script() -- OzXHub.MainScript 
+	local script = Instance.new('LocalScript', OzXHub)
+
+	local UIS = game:GetService("UserInputService")
+	local TS = game:GetService("TweenService")
+	local MainFrame = script.Parent:WaitForChild("MainFrame")
+	local SideBar = MainFrame:WaitForChild("SideBar")
+	local Buttons = SideBar:WaitForChild("Buttons")
+	local Pages = MainFrame:WaitForChild("SelectedTab")
+	local TopBar = MainFrame:WaitForChild("TopBar"):WaitForChild("Top")
+	local CloseBtn = TopBar:WaitForChild("Close")
+	local AltBtn = TopBar:WaitForChild("Alt")
+	local MinimizeBtn = TopBar:WaitForChild("Minimize")
+	local MiscPage = Pages:WaitForChild("Misc")
+	local WalkInput = MiscPage:WaitForChild("WalkSpeedInput")
+	local WalkBtn = MiscPage:WaitForChild("WalkSpeedButton")
+	local JumpInput = MiscPage:WaitForChild("JumpHeightInput")
+	local JumpBtn = MiscPage:WaitForChild("JumpPowerButton")
+	
+	local Player = game.Players.LocalPlayer
+	
+	WalkBtn.MouseButton1Click:Connect(function()
+		local char = Player.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		local speedValue = tonumber(WalkInput.Text)
+	
+		if hum and speedValue then
+			hum.WalkSpeed = speedValue
+		end
+	end)
+	
+	JumpBtn.MouseButton1Click:Connect(function()
+		local char = Player.Character
+		local hum = char and char:FindFirstChildOfClass("Humanoid")
+		local jumpValue = tonumber(JumpInput.Text)
+	
+		if hum and jumpValue then
+			hum.UseJumpPower = false
+			hum.JumpHeight = jumpValue
+		end
+	end)
+	
+	
+	local tweenInfo = TweenInfo.new(0.3, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+	local originalSize = UDim2.new(0, 721, 0, 374)
+	local isToggling = false
+	
+	MainFrame.ClipsDescendants = true
+	MainFrame.Size = originalSize
+	
+	local function toggleUI()
+		if isToggling then return end
+		isToggling = true
+	
+		if not MainFrame.Visible then
+			MainFrame.Size = UDim2.new(0, 0, 0, 0)
+			MainFrame.Visible = true
+			local tween = TS:Create(MainFrame, tweenInfo, {Size = originalSize})
+			tween:Play()
+			tween.Completed:Connect(function() 
+				isToggling = false 
+			end)
+		else
+			local tween = TS:Create(MainFrame, tweenInfo, {Size = UDim2.new(0, 0, 0, 0)})
+			tween:Play()
+			tween.Completed:Connect(function()
+				MainFrame.Visible = false
+				isToggling = false
+			end)
+		end
+	end
+	
+	local function showPage(pageName)
+		for _, page in pairs(Pages:GetChildren()) do
+			if page:IsA("Frame") or page:IsA("ScrollingFrame") then
+				page.Visible = (page.Name == pageName)
+			end
+		end
+	end
+	
+	showPage("Main")
+	
+	for _, btn in pairs(Buttons:GetChildren()) do
+		if btn:IsA("TextButton") or btn:IsA("ImageButton") then
+			btn.MouseButton1Click:Connect(function()
+				showPage(btn.Name)
+			end)
+		end
+	end
+	
+	UIS.InputBegan:Connect(function(input, chat)
+		if chat then return end
+		if input.KeyCode == Enum.KeyCode.RightControl or input.KeyCode == Enum.KeyCode.LeftControl then
+			toggleUI()
+		end
+	end)
+	
+	local dragging, dragStart, startPos
+	MainFrame.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 then
+			dragging = true
+			dragStart = input.Position
+			startPos = MainFrame.Position
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	UIS.InputChanged:Connect(function(input)
+		if dragging and input.UserInputType == Enum.UserInputType.MouseMovement then
+			local delta = input.Position - dragStart
+			MainFrame.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+		end
+	end)
+	
+	CloseBtn.MouseButton1Click:Connect(function()
+		local tween = TS:Create(MainFrame, tweenInfo, {Size = UDim2.new(0, 0, 0, 0)})
+		tween:Play()
+		tween.Completed:Connect(function()
+			script.Parent:Destroy()
+		end)
+	end)
+	
+	AltBtn.MouseButton1Click:Connect(function()
+		toggleUI()
+	end)
+	
+	local minimized = false
+	MinimizeBtn.MouseButton1Click:Connect(function()
+		if not minimized then
+			TS:Create(MainFrame, tweenInfo, {Size = UDim2.new(0, 721, 0, 30)}):Play()
+			SideBar.Visible = false
+			Pages.Visible = false
+		else
+			TS:Create(MainFrame, tweenInfo, {Size = originalSize}):Play()
+			SideBar.Visible = true
+			Pages.Visible = true
+		end
+		minimized = not minimized
+	end)
+end
+coroutine.wrap(ZFBGWRI_fake_script)()
