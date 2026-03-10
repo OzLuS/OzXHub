@@ -1245,3 +1245,35 @@ local function ZFBGWRI_fake_script() -- OzXHub.MainScript
 	end)
 end
 coroutine.wrap(ZFBGWRI_fake_script)()
+
+-- [[ OZX HUB CUSTOM LOGIC ]] --
+
+-- G2L tablosundan objeleri çekiyoruz (G2L kodun en başında tanımlı olmalı)
+local MainFrame = G2L["2"] -- MainFrame ID'si
+local SelectedTab = G2L["1b"] -- SelectedTab ID'si (txt dosyana göre)
+local SideBar = G2L["3"] -- SideBar ID'si
+
+-- 1. FIX: Görsel Kaymayı Önlemek İçin Başlangıç Ayarları
+MainFrame.ClipsDescendants = true
+MainFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+MainFrame.Position = UDim2.new(0.5, 0, 0.5, 0)
+local originalSize = UDim2.new(0, 721, 0, 374)
+
+-- 2. FPS & PING & USER (Senin yazdığın sistemi buraya entegre et)
+local fpsCounter = G2L["65"] -- Fpscounter ID
+local pingCounter = G2L["62"] -- Pingcounter ID
+local usernameText = G2L["5a"] -- displayusername ID
+local userImage = G2L["59"] -- user ID
+
+-- Kullanıcı Bilgileri
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+usernameText.Text = player.DisplayName
+
+task.spawn(function()
+    local content = Players:GetUserThumbnailAsync(player.UserId, Enum.ThumbnailType.HeadShot, Enum.ThumbnailSize.Size420x420)
+    userImage.Image = content
+end)
+
+-- FPS/Ping Döngüsü ve Diğer Fonksiyonlar Buraya...
+-- (Buraya daha önce çalışan FPS/Ping ve Misc kodlarını yapıştırabilirsin)
